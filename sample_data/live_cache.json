@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 16:52:16Z",
+  "generated_at": "2026-12-19 21:06:33Z",
   "note": "Cached live Yahoo snapshot for GitHub Pages / stlite. Browsers cannot call Yahoo directly (CORS). Local Streamlit still fetches live.",
   "snapshots": {
     "SPX": {
